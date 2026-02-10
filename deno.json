@@ -1,0 +1,15 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net --allow-env --allow-sys --allow-read --watch server.ts"
+  },
+  "imports": {
+    "dotenv": "npm:dotenv@^17.2.4",
+    "express": "npm:express@4.18.2",
+    "cors": "npm:cors@2.8.5",
+    "nodemailer": "npm:nodemailer@6.9.7",
+    "pdf-lib": "npm:pdf-lib@1.17.1"
+  },
+  "compilerOptions": {
+    "lib": ["deno.window", "dom"]
+  }
+}
