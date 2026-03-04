@@ -1,6 +1,7 @@
 import { Router } from "express";
 import { PDFDocument } from "pdf-lib";
 import nodemailer from "nodemailer";
+import { Buffer } from "node:buffer";
 
 const router = Router();
 
